@@ -3,8 +3,8 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
 
         // 例：画面中央をタップ
-        val x = 438 // Resources.getSystem().displayMetrics.widthPixels / 2f
-        val y = 1500 // Resources.getSystem().displayMetrics.heightPixels / 2f
+        val x = 438f // Resources.getSystem().displayMetrics.widthPixels / 2f
+        val y = 1500f // Resources.getSystem().displayMetrics.heightPixels / 2f
 
         val down = MotionEvent.obtain(
             SystemClock.uptimeMillis(),
